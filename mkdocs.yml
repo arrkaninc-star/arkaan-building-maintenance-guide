@@ -1,0 +1,13 @@
+site_name: دليل صيانة المباني والكشف عن التسربات
+site_description: دليل فني لكشف تسربات المياه وعزل الأسطح
+
+theme:
+  name: material
+  language: ar
+  direction: rtl
+  palette:
+    primary: teal
+    accent: amber
+
+nav:
+  - دليل صيانة المباني: index.md
